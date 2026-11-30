@@ -51,4 +51,5 @@ This repository hosts the customer installer, published application builds, and 
 |---|---|---|
 | <img src="icons/fast-mcmaster.png" alt="" width="28" height="28"> | [Fast McMaster](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-fast-mcmaster-v0.2.0-preview) | 0.2.0-preview |
 | <img src="icons/one-click-3d-print.png" alt="" width="28" height="28"> | [One Click 3D Print](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-one-click-3d-print-v2.10.0) | 2.10.0 |
+| <img src="icons/revision-pack-and-go.png" alt="" width="28" height="28"> | [Revision Pack and Go](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-revision-pack-and-go-v1.9.1) | 1.9.1 |
 <!-- kablooe-library:end -->

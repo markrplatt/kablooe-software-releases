@@ -134,6 +134,17 @@
       "notes": "Copy a region of the rendered Blender viewport to the Windows clipboard."
     },
     {
+      "id": "revision-pack-and-go",
+      "name": "Revision Pack and Go",
+      "version": "1.9.1",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "bee01db0f43f24258592610852a62b324e01820df28ca7880622bc446afa1449",
+      "bytes": 107008,
+      "entry": "",
+      "notes": "Create a new revision or phase while keeping off-the-shelf references in place. Requires 64-bit SOLIDWORKS 2024–2026 and .NET Framework 4.8. Close SOLIDWORKS before installation."
+    },
+    {
       "id": "see-all-assets",
       "name": "See All Assets",
       "version": "1.2.6",
