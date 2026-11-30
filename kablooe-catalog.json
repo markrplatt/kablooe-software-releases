@@ -1,1 +1,170 @@
-{"schema":1,"apps":[]}
+{
+  "schema": 1,
+  "apps": [
+    {
+      "id": "atelier",
+      "name": "Atelier Drawing Studio",
+      "version": "1.0.0-alpha.40",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "bc6bd1a0399818fdf6660a5b02301d2fb456a22694d487f40d25d0216d065f93",
+      "bytes": 112348819,
+      "entry": "",
+      "notes": "Standalone pen drawing and painting studio. Alpha release."
+    },
+    {
+      "id": "bambulab-excel",
+      "name": "BambuLab Excel Plugin",
+      "version": "0.2.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "13195e06838e4f1c4d9e144d00449d65181a38dadea9a27f51cbb952331f3506",
+      "bytes": 2094888,
+      "entry": "",
+      "notes": "Control Kablooe Print Logger and Excel from Codex. Requires Codex CLI with plugin support, the desktop logger and Python with openpyxl."
+    },
+    {
+      "id": "camera-batch-render",
+      "name": "Camera Batch Render",
+      "version": "1.0.3",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "51844ef0b89dca806725cd6fc35beb1d7fcbec4187f1f5fbfe7548fc5ed0f056",
+      "bytes": 2079988,
+      "entry": "",
+      "notes": "Render a batch of selected cameras in Blender."
+    },
+    {
+      "id": "dual-hide",
+      "name": "Dual Hide",
+      "version": "1.0.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "909a3e88fc5ec7a1067287d01bdda3e147503b9af34aee3d7b0ff1c38bf803bd",
+      "bytes": 2081345,
+      "entry": "",
+      "notes": "Use a second set of object visibility controls in Blender."
+    },
+    {
+      "id": "easy-decals",
+      "name": "Easy Decals",
+      "version": "1.5.4",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "fd1a5baf561d94bd71cd114cc17a8d95a8368b25d37542fa11daef448550c044",
+      "bytes": 2094615,
+      "entry": "",
+      "notes": "Place and move image decals on Blender mesh surfaces."
+    },
+    {
+      "id": "false-color-exposure",
+      "name": "False Color Exposure",
+      "version": "1.2.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "957aac65def054b1f204698eaf82c6e0d0f0bb6e29335b00075200a531ab17a5",
+      "bytes": 2070591,
+      "entry": "",
+      "notes": "Check exposure with a false-color heat map."
+    },
+    {
+      "id": "fast-mcmaster",
+      "name": "Fast McMaster",
+      "version": "0.2.0-preview",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "525b694cce1118441a505f39f1bc3f014d5a1088fcdba983df032f7275d0a5d2",
+      "bytes": 2286458,
+      "entry": "",
+      "notes": "Independent catalog browser for SolidWorks 2026 and WebView2. Enable Fast McMaster under Tools > Add-Ins. Preview release."
+    },
+    {
+      "id": "print-logger",
+      "name": "Kablooe Print Logger",
+      "version": "2.6.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "45385cca5083c414e3ad8a65199fcdd48015fb0515d3b036f173290b0a911274",
+      "bytes": 319488,
+      "entry": "",
+      "notes": "Log print jobs and costs in Excel. Windows desktop app."
+    },
+    {
+      "id": "material-surface-preview",
+      "name": "Material Surface Preview",
+      "version": "1.0.1",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "29bd44d6e7ebb0d904407305d701b096bfe53d909a65b299c0b0a5180d2c54fb",
+      "bytes": 2078315,
+      "entry": "",
+      "notes": "Highlight faces that use the selected Blender material."
+    },
+    {
+      "id": "one-click-3d-print",
+      "name": "One Click 3D Print",
+      "version": "2.10.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "d44f6251c38907e9f74938602daa63ebd01f9f9f28033d715e408897df2fd8bc",
+      "bytes": 2217879,
+      "entry": "",
+      "notes": "Export STEP or send models to Bambu Studio, ELEGOO SatelLite or Platform. Close SolidWorks before installation."
+    },
+    {
+      "id": "platform",
+      "name": "Platform Slicer",
+      "version": "0.68.2",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "e12c25c1b846787534e0ceea2b722101a6711349d2129a617ffd31d967c68fae",
+      "bytes": 80211196,
+      "entry": "",
+      "notes": "Prepare and slice resin prints. Beta release."
+    },
+    {
+      "id": "rendered-screenshot",
+      "name": "Rendered Screenshot",
+      "version": "2.2.1",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "cfa678be9383d5c66a5465efd154466b612ddea5e375380d6516476a1d531114",
+      "bytes": 2088327,
+      "entry": "",
+      "notes": "Copy a region of the rendered Blender viewport to the Windows clipboard."
+    },
+    {
+      "id": "see-all-assets",
+      "name": "See All Assets",
+      "version": "1.2.6",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "fe30ac64171c978784fa12bacacab91a094855c68cd986a9fbae65e35d6da25a",
+      "bytes": 2117264,
+      "entry": "",
+      "notes": "Browse, search and preview design assets across folders."
+    },
+    {
+      "id": "simple-materials",
+      "name": "Simple Materials",
+      "version": "1.1.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "0caab35a39f799743adbf99d9832cc453cc95be80cabe2d95bf6b67d8d87b3ed",
+      "bytes": 2089735,
+      "entry": "",
+      "notes": "Browse, preview and apply materials from local Blender files."
+    },
+    {
+      "id": "step-importer",
+      "name": "STEP Importer for Blender",
+      "version": "2.39.2",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "952adea6066ebdf9a5121de5226890e0a2e1421cc9f2f67fe43bc4ee08d0d91d",
+      "bytes": 532181605,
+      "entry": "",
+      "notes": "Primary STEP importer. Blender extension for Windows x64, verified with Blender 5.2 and 5.3. Review build."
+    }
+  ]
+}
