@@ -32,12 +32,6 @@ This repository hosts the customer installer, published application builds, and 
 | <img src="icons/simple-materials.png" alt="" width="28" height="28"> | [Simple Materials](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-simple-materials-v1.1.0) | 1.1.0 |
 | <img src="icons/step-importer.png" alt="" width="28" height="28"> | [STEP Importer for Blender](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-step-importer-v2.39.2) | 2.39.2 |
 
-### Codex plugins
-
-| | Application | Version |
-|---|---|---|
-| <img src="icons/bambulab-excel.png" alt="" width="28" height="28"> | [BambuLab Excel Plugin](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-bambulab-excel-v0.2.0) | 0.2.0 |
-
 ### Design & assets
 
 | | Application | Version |
