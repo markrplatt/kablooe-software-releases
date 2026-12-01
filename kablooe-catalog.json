@@ -169,13 +169,13 @@
     {
       "id": "sticky-feature-pane",
       "name": "Sticky Feature Pane",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "kind": "setup",
       "file": "build.exe",
-      "sha256": "3a557fb73df95beb3c1e015b47c6c7f8fcf93138e17b874826d61543f0ff642a",
-      "bytes": 156160,
+      "sha256": "4c954d35213e2304d8025ca6016b9373d585953308663f9e031eee3ced791dfe",
+      "bytes": 164864,
       "entry": "",
-      "notes": "Pin features, sketches, bodies, planes, components and mates beside the FeatureManager tree. Save the document to keep its pins. Close SOLIDWORKS before installation. Setup requires administrator approval."
+      "notes": "Pin a feature from a component directly in the assembly tree. Each instance keeps its own shortcut. Save the assembly to keep its pins. Close SOLIDWORKS before updating and approve the administrator prompt."
     }
   ]
 }
