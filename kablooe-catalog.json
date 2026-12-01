@@ -165,6 +165,17 @@
       "bytes": 532181605,
       "entry": "",
       "notes": "Primary STEP importer. Blender extension for Windows x64, verified with Blender 5.2 and 5.3. Review build."
+    },
+    {
+      "id": "sticky-feature-pane",
+      "name": "Sticky Feature Pane",
+      "version": "2.0.0",
+      "kind": "setup",
+      "file": "build.exe",
+      "sha256": "3a557fb73df95beb3c1e015b47c6c7f8fcf93138e17b874826d61543f0ff642a",
+      "bytes": 156160,
+      "entry": "",
+      "notes": "Pin features, sketches, bodies, planes, components and mates beside the FeatureManager tree. Save the document to keep its pins. Close SOLIDWORKS before installation. Setup requires administrator approval."
     }
   ]
 }
