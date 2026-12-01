@@ -37,7 +37,7 @@ This repository hosts the customer installer, published application builds, and 
 | | Application | Version |
 |---|---|---|
 | <img src="icons/atelier.png" alt="" width="28" height="28"> | [Atelier Drawing Studio](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-atelier-v1.0.0-alpha.40) | 1.0.0-alpha.40 |
-| <img src="icons/see-all-assets.png" alt="" width="28" height="28"> | [See All Assets](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-see-all-assets-v1.3.0) | 1.3.0 |
+| <img src="icons/see-all-assets.png" alt="" width="28" height="28"> | [See All Assets](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-see-all-assets-v1.3.1) | 1.3.1 |
 
 ### SolidWorks add-ins
 
