@@ -169,13 +169,13 @@
     {
       "id": "sticky-feature-pane",
       "name": "Sticky Feature Pane",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "kind": "setup",
       "file": "build.exe",
-      "sha256": "4c954d35213e2304d8025ca6016b9373d585953308663f9e031eee3ced791dfe",
-      "bytes": 164864,
+      "sha256": "b4e263b3a049f707329cad86f235bce5d8d01c9f601b6d2bd1caa17263b2716f",
+      "bytes": 163840,
       "entry": "",
-      "notes": "Pin a feature from a component directly in the assembly tree. Each instance keeps its own shortcut. Save the assembly to keep its pins. Close SOLIDWORKS before updating and approve the administrator prompt."
+      "notes": "Visibility and transparency now match the SOLIDWORKS Display Pane. Hidden and transparent items show icons. Blank cells remain clickable and show tooltips. Save your work and close SOLIDWORKS before updating."
     }
   ]
 }
