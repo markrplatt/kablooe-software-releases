@@ -103,13 +103,13 @@
     {
       "id": "platform",
       "name": "Platform Slicer",
-      "version": "0.68.3",
+      "version": "0.68.4",
       "kind": "setup",
       "file": "build.exe",
-      "sha256": "1ee30bfd70185e51a36aa711fd69c45bdde70270942cc89793e7968a114b2132",
-      "bytes": 80234104,
+      "sha256": "e4af9440c579a66be69defeb96985b5c78e49d423293a4ccf9b47a80800f4f65",
+      "bytes": 80292962,
       "entry": "",
-      "notes": "Beta release. The printer status panel has a clearer progress bar and wraps long material names. High performance mode turns off background blur."
+      "notes": "Beta release. Fixes early print progress on Saturn and Jupiter printers. Layer 2 of 672 now shows about 0.3% in both the printer status panel and the Printing page. Unfinished jobs stay below 100%."
     },
     {
       "id": "rendered-screenshot",
