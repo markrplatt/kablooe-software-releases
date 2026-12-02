@@ -17,7 +17,7 @@ This repository hosts the customer installer, published application builds, and 
 | | Application | Version |
 |---|---|---|
 | <img src="icons/print-logger.png" alt="" width="28" height="28"> | [Kablooe Print Logger](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-print-logger-v2.6.0) | 2.6.0 |
-| <img src="icons/platform.png" alt="" width="28" height="28"> | [Platform Slicer](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-platform-v0.68.2) | 0.68.2 |
+| <img src="icons/platform.png" alt="" width="28" height="28"> | [Platform Slicer](https://github.com/markrplatt/kablooe-software-releases/releases/tag/kablooe-platform-v0.68.3) | 0.68.3 |
 
 ### Blender add-ons
 

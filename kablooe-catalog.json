@@ -103,13 +103,13 @@
     {
       "id": "platform",
       "name": "Platform Slicer",
-      "version": "0.68.2",
+      "version": "0.68.3",
       "kind": "setup",
       "file": "build.exe",
-      "sha256": "e12c25c1b846787534e0ceea2b722101a6711349d2129a617ffd31d967c68fae",
-      "bytes": 80211196,
+      "sha256": "1ee30bfd70185e51a36aa711fd69c45bdde70270942cc89793e7968a114b2132",
+      "bytes": 80234104,
       "entry": "",
-      "notes": "Prepare and slice resin prints. Beta release."
+      "notes": "Beta release. The printer status panel has a clearer progress bar and wraps long material names. High performance mode turns off background blur."
     },
     {
       "id": "rendered-screenshot",
