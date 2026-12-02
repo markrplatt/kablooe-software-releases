@@ -169,13 +169,13 @@
     {
       "id": "sticky-feature-pane",
       "name": "Sticky Feature Pane",
-      "version": "2.0.3",
+      "version": "2.0.5",
       "kind": "setup",
       "file": "build.exe",
-      "sha256": "cca7a6eba2ffd55c7d41c0034ae13631871c7e60fc9463995b009a8b94cb752a",
-      "bytes": 165376,
+      "sha256": "18399e956ded1553571a1c1da77ac28633da5d4fa055b011a4154de8ab68643f",
+      "bytes": 174080,
       "entry": "",
-      "notes": "Visibility and transparency each have a clickable icon. A filled blue cube means visible and an outline cube means hidden. Gray stacked cubes indicate opaque and yellow stacked cubes indicate transparent. Save your work and close SOLIDWORKS before updating."
+      "notes": "Selecting a body, face, edge, or vertex in SOLIDWORKS highlights the matching body in the pane. Body names stay aligned as you scroll. Includes reduced idle work in assemblies and when the pane is collapsed. Save your work and close SOLIDWORKS before updating."
     }
   ]
 }
